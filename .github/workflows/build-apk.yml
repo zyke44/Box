@@ -18,7 +18,7 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Auto-fix kotlinOptions and compileSdk
+      - name: Auto-fix Gradle and Hilt metadata
         working-directory: Android/src
         run: |
           python3 -c '
@@ -31,6 +31,8 @@ jobs:
                   new_content += "\nkotlin {\n    compilerOptions {\n        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)\n    }\n}\n"
               new_content = re.sub(r"compileSdk\s*=\s*[^\n]+", "compileSdk = 36", new_content)
               new_content = re.sub(r"release\(\d+\)", "release(36)", new_content)
+              if "kapt(" in new_content and "kotlin-metadata-jvm" not in new_content:
+                  new_content = new_content.replace("dependencies {", "dependencies {\n    kapt(\"org.jetbrains.kotlin:kotlin-metadata-jvm:2.5.0\")", 1)
               if new_content != content:
                   with open(path, "w") as f:
                       f.write(new_content)
@@ -44,7 +46,6 @@ jobs:
       - name: Build Debug APK
         working-directory: Android/src
         run: ./gradlew assembleDebug -x checkDebugAarMetadata
-        
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
