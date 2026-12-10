@@ -15,405 +15,350 @@
 -->
 
 <resources>
-  <!-- TODO(jingjin): Add translation support when i18n is ready. -->
-  <string name="all" translatable="false">All</string>
-  <string name="add" translatable="false">Add</string>
-  <string name="added" translatable="false">Added</string>
-  <string name="add_audio" translatable="false">+Audio</string>
-  <string name="aicore_access_panel_title" translatable="false">You cannot access this model yet. Please follow the steps and return when complete.</string>
-  <string name="aicore_access_panel_button" translatable="false">Open guide</string>
-  <string name="aicore_image_limit_message" translatable="false">The current model can only support 1 image per chat. To ask about another image, create a new chat.</string>
-  <string name="aichat_initializing_title" translatable="false">Initializing model</string>
-  <string name="aichat_initializing_content" translatable="false">Sit tight, this can take up to 1 minute</string>
-  <string name="app_intro" translatable="false">Explore a world of amazing on-device models from</string>
-  <string name="app_name" translatable="false">Google AI Edge Gallery</string>
-  <string name="app_name_first_part" translatable="false">Google AI</string>
-  <string name="app_name_second_part" translatable="false">Edge Gallery</string>
-  <string name="askimage_emptystate_title" translatable="false">Ask Image</string>
-  <string name="askimage_emptystate_content" translatable="false">To get started, tap the + below to add an image (max 10 images per chat) and type a prompt to ask a question about it!</string>
-  <string name="askimage_emptystate_content_aicore" translatable="false">To get started, tap the + below to add an image (max 1 image per chat) and type a prompt to ask a question about it!</string>
-  <string name="askaudio_emptystate_title" translatable="false">Ask Audio</string>
-  <string name="askaudio_emptystate_content" translatable="false">To get started, tap the + below to add a audio clip (limited to 1 clip up to 30 seconds) and type a prompt to transcribe or translate it!</string>
-  <string name="gallery_news_notification_title" translatable="false">Gallery News</string>
-  <string name="baseline" translatable="false">Baseline</string>
-  <string name="basic_info" translatable="false">Basic info</string>
-  <string name="benchmark" translatable="false">Benchmark</string>
-  <string name="benchmark_comparison_help_title" translatable="false">How to compare benchmark runs</string>
-  <string name="benchmark_comparison_help_content" translatable="false">Compare benchmark runs by tapping the **Baseline** chip on any run result card to set the run as the comparison baseline. We\'ll automatically calculate and display the percentage differences in **all other** run result cards.</string>
-  <string name="benchmark_model" translatable="false">Benchmark model</string>
-  <string name="benchmark_results" translatable="false">Benchmark results</string>
-  <string name="benchmark_no_results" translatable="false">No benchmark results</string>
-  <string name="benchmark_tokens_limit_message" translatable="false">Ensure that the sum of prefill and decode tokens remains under the model\'s maximum token limit (%d vs %d)</string>
-  <string name="best_overall" translatable="false">Best overall</string>
-  <string name="model_list_experimental_label" translatable="false">EXPERIMENTAL</string>
-  <string name="cancel" translatable="false">Cancel</string>
-  <string name="category_unlabeled" translatable="false">Unlabeled</string>
-  <string name="category_llm" translatable="false">Local Chat</string>
-  <string name="category_agents" translatable="false">Agents</string>
-  <string name="category_classical_ml" translatable="false">Classical ML</string>
-  <string name="category_experimental" translatable="false">Experimental</string>
-  <string name="category_image_gen" translatable="false">Local Diffusion</string>
-  <string name="category_voice" translatable="false">Voice</string>
-  <string name="chat_textinput_placeholder" translatable="false">Type message…</string>
-  <string name="chat_you" translatable="false">You</string>
-  <string name="chat_llm_agent_name" translatable="false">LLM</string>
-  <string name="show_thinking" translatable="false">Show thinking</string>
-  <string name="checking_access" translatable="false">Checking access...</string>
-  <string name="close" translatable="false">Close</string>
-  <string name="collapse_all" translatable="false">Collapse all</string>
-  <string name="discard" translatable="false">Discard</string>
-  <string name="discard_changes_dialog_title" translatable="false">Discard changes?</string>
-  <string name="discard_changes_dialog_content" translatable="false">You have unsaved changes. Are you sure you want to discard them?</string>
-  <string name="delete_benchmark_result_dialog_title" translatable="false">Delete benchmark result</string>
-  <string name="delete_benchmark_result_dialog_content" translatable="false">Are you sure you want to delete the benchmark result?</string>
-  <string name="error" translatable="false">Error</string>
-  <string name="confirm_delete_model_dialog_title" translatable="false">Delete download</string>
-  <string name="confirm_delete_model_dialog_content" translatable="false">Are you sure you want to delete the downloaded model \"%s\"?</string>
-  <string name="conversation_reset_message" translatable="false">Conversation was reset</string>
-  <string name="engin_reset_message" translatable="false">Engine was reset</string>
-  <string name="chat_agent_agent_name" translatable="false">Agent</string>
-  <string name="chat_generic_agent_name" translatable="false">Model</string>
-  <string name="chat_generic_result_name" translatable="false">Result</string>
-  <string name="clear" translatable="false">Clear</string>
-  <string name="collect" translatable="false">Collect</string>
-  <string name="color" translatable="false">Color</string>
-  <string name="config_dialog_tab_model_configs" translatable="false">Model configs</string>
-  <string name="config_dialog_tab_system_prompt" translatable="false">System prompt</string>
-  <string name="continue_button_label" translatable="false">Continue</string>
-  <string name="conversation_history" translatable="false">Conversation History</string>
-  <string name="copy" translatable="false">Copy</string>
-  <string name="create" translatable="false">Create</string>
-  <string name="delete" translatable="false">Delete</string>
-  <string name="description_required" translatable="false">Description*</string>
-  <string name="disabled" translatable="false">Disabled</string>
-  <string name="dismiss" translatable="false">Dismiss</string>
-  <string name="done" translatable="false">Done</string>
-  <string name="download" translatable="false">Download</string>
-  <string name="downloaded_size" translatable="false">%1$s downloaded</string>
-  <string name="drawer_settings_label" translatable="false">Settings</string>
-  <string name="drawer_settings_description" translatable="false">Manage application settings</string>
-  <string name="drawer_models_label" translatable="false">Models</string>
-  <string name="drawer_models_description" translatable="false">Browse, try, and benchmark models</string>
-  <string name="edit" translatable="false">Edit</string>
-  <string name="edit_secret" translatable="false">Edit secret</string>
-  <string name="enter_instruction" translatable="false">Enter instruction</string>
-  <string name="expand_all" translatable="false">Expand all</string>
-  <string name="failed_to_save" translatable="false">Failed to save</string>
-  <string name="flashlight_off_message" translatable="false">I\'ve turned off the flashlight.</string>
-  <string name="flashlight_on_message" translatable="false">I\'ve turned on the flashlight.</string>
-  <string name="function_name" translatable="false">Function name</string>
-  <string name="generate_and_copy" translatable="false">Generate and copy</string>
-  <string name="grant_permissions" translatable="false">Grant permissions</string>
-  <string name="grant_record_audio_permission" translatable="false">Grant record audio permission</string>
-  <string name="hold_down_to_talk" translatable="false">Hold to talk</string>
-  <string name="input_history" translatable="false">Input history</string>
-  <string name="instructions" translatable="false">Instructions</string>
-  <string name="introducing" translatable="false">Introducing</string>
-  <string name="invalid_response" translatable="false">Invalid response</string>
-  <string name="learn_more" translatable="false">Learn more and see model license</string>
-  <string name="listening" translatable="false">Listening...</string>
-  <string name="litert_community_label" translatable="false">LiteRT community</string>
-  <string name="loading_model_list" translatable="false">Loading model list...</string>
-  <string name="logs_viewer_filter_text_input_placeholder" translatable="false">Filter logs</string>
-  <string name="logs_viewer_title" translatable="false">Logs viewer</string>
-  <string name="logs_viewer_no_matching_logs" translatable="false">No logs match the filter</string>
-  <string name="memory_warning_content" translatable="false">The model you\'ve selected may exceed your device\'s memory, which can cause the app to crash. For the best experience, we recommend trying a smaller model.</string>
-  <string name="memory_warning_proceed_anyway" translatable="false">Proceed anyway</string>
-  <string name="memory_warning_title" translatable="false">Memory Warning</string>
-  <string name="max_tokens_warning_message" translatable="false">Setting max tokens above 10000 may cause app to be unstable.</string>
-  <string name="model_is_initializing_msg" translatable="false">Initializing model…</string>
-  <string name="model_list_imported_models_title" translatable="false">Imported models</string>
-  <plurals name="model_list_number_of_models_available" translatable="false">
-    <item quantity="one">%d model available</item>
-    <item quantity="other">%d models available</item>
+  <!-- Traduction française de Box. -->
+  <string name="all">Tout</string>
+  <string name="add">Ajouter</string>
+  <string name="added">Ajouté</string>
+  <string name="add_audio">+Audio</string>
+  <string name="aicore_access_panel_title">Vous ne pouvez pas encore accéder à ce modèle. Suivez les étapes puis revenez une fois terminé.</string>
+  <string name="aicore_access_panel_button">Ouvrir le guide</string>
+  <string name="aicore_image_limit_message">Le modèle actuel ne prend en charge qu’une seule image par conversation. Pour interroger une autre image, créez une nouvelle conversation.</string>
+  <string name="aichat_initializing_title">Initialisation du modèle</string>
+  <string name="aichat_initializing_content">Patientez, cela peut prendre jusqu’à 1 minute</string>
+  <string name="app_intro">Découvrez un monde de modèles étonnants fonctionnant sur l’appareil, proposés par</string>
+  <string name="askimage_emptystate_title">Interroger une image</string>
+  <string name="askimage_emptystate_content">Pour commencer, appuyez sur le + ci-dessous pour ajouter une image (10 images maximum par conversation) et saisissez une question à son sujet !</string>
+  <string name="askimage_emptystate_content_aicore">Pour commencer, appuyez sur le + ci-dessous pour ajouter une image (1 image maximum par conversation) et saisissez une question à son sujet !</string>
+  <string name="askaudio_emptystate_title">Interroger un audio</string>
+  <string name="askaudio_emptystate_content">Pour commencer, appuyez sur le + ci-dessous pour ajouter un clip audio (1 clip de 30 secondes maximum) et saisissez une consigne pour le transcrire ou le traduire !</string>
+  <string name="gallery_news_notification_title">Actualités de la galerie</string>
+  <string name="baseline">Référence</string>
+  <string name="basic_info">Informations de base</string>
+  <string name="benchmark">Benchmark</string>
+  <string name="benchmark_comparison_help_title">Comment comparer des exécutions de benchmark</string>
+  <string name="benchmark_comparison_help_content">Comparez des exécutions de benchmark en appuyant sur la pastille **Référence** de n’importe quelle carte de résultat pour définir cette exécution comme référence de comparaison. Nous calculerons et afficherons automatiquement les écarts en pourcentage dans **toutes les autres** cartes de résultat.</string>
+  <string name="benchmark_model">Benchmarker le modèle</string>
+  <string name="benchmark_results">Résultats du benchmark</string>
+  <string name="benchmark_no_results">Aucun résultat de benchmark</string>
+  <string name="benchmark_tokens_limit_message">Assurez-vous que la somme des jetons de préremplissage et de décodage reste inférieure à la limite maximale de jetons du modèle (%d contre %d)</string>
+  <string name="best_overall">Meilleur dans l’ensemble</string>
+  <string name="model_list_experimental_label">EXPÉRIMENTAL</string>
+  <string name="cancel">Annuler</string>
+  <string name="category_unlabeled">Sans catégorie</string>
+  <string name="category_llm">Chat local</string>
+  <string name="category_agents">Agents</string>
+  <string name="category_classical_ml">ML classique</string>
+  <string name="category_experimental">Expérimental</string>
+  <string name="category_image_gen">Diffusion locale</string>
+  <string name="category_voice">Voix</string>
+  <string name="chat_textinput_placeholder">Saisissez un message…</string>
+  <string name="chat_you">Vous</string>
+  <string name="chat_llm_agent_name">LLM</string>
+  <string name="show_thinking">Afficher la réflexion</string>
+  <string name="checking_access">Vérification de l’accès…</string>
+  <string name="close">Fermer</string>
+  <string name="collapse_all">Tout réduire</string>
+  <string name="discard">Abandonner</string>
+  <string name="discard_changes_dialog_title">Abandonner les modifications ?</string>
+  <string name="discard_changes_dialog_content">Vous avez des modifications non enregistrées. Voulez-vous vraiment les abandonner ?</string>
+  <string name="delete_benchmark_result_dialog_title">Supprimer le résultat du benchmark</string>
+  <string name="delete_benchmark_result_dialog_content">Voulez-vous vraiment supprimer le résultat du benchmark ?</string>
+  <string name="error">Erreur</string>
+  <string name="confirm_delete_model_dialog_title">Supprimer le téléchargement</string>
+  <string name="confirm_delete_model_dialog_content">Voulez-vous vraiment supprimer le modèle téléchargé « %s » ?</string>
+  <string name="conversation_reset_message">La conversation a été réinitialisée</string>
+  <string name="engin_reset_message">Le moteur a été réinitialisé</string>
+  <string name="chat_agent_agent_name">Agent</string>
+  <string name="chat_generic_agent_name">Modèle</string>
+  <string name="chat_generic_result_name">Résultat</string>
+  <string name="clear">Effacer</string>
+  <string name="collect">Collecter</string>
+  <string name="color">Couleur</string>
+  <string name="config_dialog_tab_model_configs">Paramètres du modèle</string>
+  <string name="config_dialog_tab_system_prompt">Invite système</string>
+  <string name="continue_button_label">Continuer</string>
+  <string name="conversation_history">Historique des conversations</string>
+  <string name="copy">Copier</string>
+  <string name="create">Créer</string>
+  <string name="delete">Supprimer</string>
+  <string name="description_required">Description*</string>
+  <string name="disabled">Désactivé</string>
+  <string name="dismiss">Ignorer</string>
+  <string name="done">Terminé</string>
+  <string name="download">Télécharger</string>
+  <string name="downloaded_size">%1$s téléchargés</string>
+  <string name="drawer_settings_label">Paramètres</string>
+  <string name="drawer_settings_description">Gérer les paramètres de l’application</string>
+  <string name="drawer_models_label">Modèles</string>
+  <string name="drawer_models_description">Parcourir, essayer et benchmarker des modèles</string>
+  <string name="edit">Modifier</string>
+  <string name="edit_secret">Modifier le secret</string>
+  <string name="enter_instruction">Saisir une instruction</string>
+  <string name="expand_all">Tout développer</string>
+  <string name="failed_to_save">Échec de l’enregistrement</string>
+  <string name="flashlight_off_message">J’ai éteint la lampe de poche.</string>
+  <string name="flashlight_on_message">J’ai allumé la lampe de poche.</string>
+  <string name="function_name">Nom de la fonction</string>
+  <string name="generate_and_copy">Générer et copier</string>
+  <string name="grant_permissions">Accorder les autorisations</string>
+  <string name="grant_record_audio_permission">Accorder l’autorisation d’enregistrer l’audio</string>
+  <string name="hold_down_to_talk">Maintenir pour parler</string>
+  <string name="input_history">Historique de saisie</string>
+  <string name="instructions">Instructions</string>
+  <string name="introducing">Voici</string>
+  <string name="invalid_response">Réponse invalide</string>
+  <string name="learn_more">En savoir plus et consulter la licence du modèle</string>
+  <string name="listening">Écoute en cours…</string>
+  <string name="loading_model_list">Chargement de la liste des modèles…</string>
+  <string name="logs_viewer_filter_text_input_placeholder">Filtrer les journaux</string>
+  <string name="logs_viewer_title">Visionneuse de journaux</string>
+  <string name="logs_viewer_no_matching_logs">Aucun journal ne correspond au filtre</string>
+  <string name="memory_warning_content">Le modèle sélectionné risque de dépasser la mémoire de votre appareil, ce qui peut provoquer un plantage de l’application. Pour une meilleure expérience, nous vous recommandons d’essayer un modèle plus petit.</string>
+  <string name="memory_warning_proceed_anyway">Continuer quand même</string>
+  <string name="memory_warning_title">Avertissement mémoire</string>
+  <string name="max_tokens_warning_message">Définir un nombre maximal de jetons supérieur à 10 000 peut rendre l’application instable.</string>
+  <string name="model_is_initializing_msg">Initialisation du modèle…</string>
+  <string name="model_list_imported_models_title">Modèles importés</string>
+  <plurals name="model_list_number_of_models_available">
+    <item quantity="one">%d modèle disponible</item>
+    <item quantity="many">%d modèles disponibles</item>
+    <item quantity="other">%d modèles disponibles</item>
   </plurals>
-  <string name="model_list_recommended_models_title" translatable="false">Recommended models</string>
-  <string name="model_manager" translatable="false">Model Manager</string>
-  <string name="model_manager_select_task_title" translatable="false">Select a use case to try</string>
-  <string name="model_not_downloaded_msg" translatable="false">Model not downloaded yet</string>
-  <string name="name" translatable="false">Name</string>
-  <string name="no_cutouts_collected" translatable="false">No cutouts collected</string>
-  <string name="notification_content_fail" translatable="false">Failed to download model "%s"</string>
-  <string name="notification_content_success" translatable="false">Model "%s" has been downloaded</string>
-  <string name="notification_title_fail" translatable="false">Model download failed</string>
-  <string name="notification_title_success" translatable="false">Model download succeeded</string>
-  <string name="ok" translatable="false">OK</string>
-  <string name="paste_from_clipboard" translatable="false">Paste from clipboard</string>
-  <string name="pick_from_album" translatable="false">Pick from album</string>
-  <string name="preview" translatable="false">Preview</string>
-  <string name="release_to_send" translatable="false">Release to send</string>
-  <string name="replace" translatable="false">Replace</string>
-  <string name="results" translatable="false">Results</string>
-  <string name="reset" translatable="false">Reset</string>
-  <string name="reset_note" translatable="false">Tapping \"Reset\" will reset LiteRT-LM engine only. The game progress won\'t be affected.</string>
-  <string name="resetting_engine" translatable="false">Resetting engine...</string>
-  <string name="restore_default" translatable="false">Restore default</string>
-  <string name="reinitializing_description" translatable="false">The game progress won\'t be affected</string>
-  <string name="run" translatable="false">Run</string>
-  <string name="running" translatable="false">Running...</string>
-  <plurals name="runs" translatable="false">
-    <item quantity="one">%d run</item>
-    <item quantity="other">%d runs</item>
+  <string name="model_list_recommended_models_title">Modèles recommandés</string>
+  <string name="model_manager">Gestionnaire de modèles</string>
+  <string name="model_manager_select_task_title">Choisissez un cas d’usage à essayer</string>
+  <string name="model_not_downloaded_msg">Modèle pas encore téléchargé</string>
+  <string name="name">Nom</string>
+  <string name="no_cutouts_collected">Aucune découpe collectée</string>
+  <string name="notification_content_fail">Échec du téléchargement du modèle « %s »</string>
+  <string name="notification_content_success">Le modèle « %s » a été téléchargé</string>
+  <string name="notification_title_fail">Échec du téléchargement du modèle</string>
+  <string name="notification_title_success">Téléchargement du modèle réussi</string>
+  <string name="ok">OK</string>
+  <string name="paste_from_clipboard">Coller depuis le presse-papiers</string>
+  <string name="pick_from_album">Choisir dans l’album</string>
+  <string name="preview">Aperçu</string>
+  <string name="release_to_send">Relâcher pour envoyer</string>
+  <string name="replace">Remplacer</string>
+  <string name="results">Résultats</string>
+  <string name="reset">Réinitialiser</string>
+  <string name="reset_note">Appuyer sur « Réinitialiser » réinitialisera uniquement le moteur LiteRT-LM. La progression de la partie ne sera pas affectée.</string>
+  <string name="resetting_engine">Réinitialisation du moteur…</string>
+  <string name="restore_default">Restaurer les valeurs par défaut</string>
+  <string name="reinitializing_description">La progression de la partie ne sera pas affectée</string>
+  <string name="run">Exécuter</string>
+  <string name="running">Exécution en cours…</string>
+  <plurals name="runs">
+    <item quantity="one">%d exécution</item>
+    <item quantity="many">%d exécutions</item>
+    <item quantity="other">%d exécutions</item>
   </plurals>
-  <string name="run_again" translatable="false">Run again</string>
-  <string name="run_benchmark" translatable="false">Run benchmark</string>
-  <string name="run_benchmark_confirmation_msg" translatable="false">This process typically takes several minutes and cannot be interrupted once started. Would you like to proceed?</string>
-  <string name="running_benchmark_msg" translatable="false">Running model benchmark...</string>
-  <string name="save" translatable="false">Save</string>
-  <string name="secret" translatable="false">Secret</string>
-  <string name="select_downloaded_model" translatable="false">Select a downloaded model</string>
-  <string name="select_model" translatable="false">Select a model</string>
-  <string name="selected_count" translatable="false">%d selected</string>
-    <string name="settings_dialog_gemma_prohibited_use_policy" translatable="false">Gemma Prohibited Use Policy</string>
-  <string name="share" translatable="false">Share</string>
-  <string name="slide_up_to_cancel" translatable="false">Slide up to cancel</string>
-  <string name="system_prompt_updated" translatable="false">System prompt updated</string>
-  <string name="take_a_picture" translatable="false">Take a picture</string>
-  <string name="tap_to_change_color" translatable="false">Tap to change color</string>
-  <string name="tap_to_see_value" translatable="false">Tap on graph to see value</string>
-  <string name="test" translatable="false">Test</string>
-  <string name="text_image_generation_text_field_placeholder" translatable="false">Type prompt…</string>
-  <string name="text_input_placeholder_llm_chat" translatable="false">Type prompt…</string>
-  <string name="tos_dialog_title_app" translatable="false">Welcome to Box</string>
-  <string name="tos_dialog_title_gemma" translatable="false">Gemma Terms of Use</string>
-  <string name="tos_dialog_accept_and_continue_button_label" translatable="false">Accept &amp; continue</string>
-  <string name="tos_dialog_agree_and_continue_button_label" translatable="false">Agree &amp; continue</string>
-  <string name="try_it" translatable="false">Open</string>
-  <string name="turn_on_all" translatable="false">Turn on all</string>
-  <string name="turn_off_all" translatable="false">Turn off all</string>
-  <string name="undo" translatable="false">Undo</string>
-  <string name="unsupported_action" translatable="false">Unsupported action</string>
-  <string name="set_screen_brightness_message" translatable="false">I\'ve set the screen brightness to %1$d%%.</string>
-  <string name="set_timer_message" translatable="false">Setting the timer for %1$d seconds.</string>
-  <string name="add_calendar_event_message" translatable="false">Adding \"Team meeting (10AM-11AM)\" to your calendar.</string>
-  <string name="take_picture_message" translatable="false">Opening the camera app.</string>
-  <string name="mobile_actions_title" translatable="false">Mobile Actions</string>
-  <string name="mobile_actions_description" translatable="false">Control your device with simple commands</string>
-  <string name="mobile_actions_supported_actions" translatable="false">Supported sample actions:</string>
-  <string name="mobile_actions_tab_model_response" translatable="false">Model response</string>
-  <string name="mobile_actions_tab_function_called" translatable="false">Function(s) called</string>
-  <string name="view_results" translatable="false">View results</string>
-  <string name="view_console_logs" translatable="false">View console logs</string>
-  <string name="warming_up" translatable="false">warming up…</string>
-  <string name="warning_no_function_call" translatable="false">No function recognized</string>
-  <string name="snackbar_no_function_call" translatable="false">No function recognized</string>
-  <string name="unknown_error" translatable="false">Unknown error</string>
-  <string name="view" translatable="false">View</string>
-  <string name="view_in_full_screen" translatable="false">View in full screen</string>
-
-  <plurals name="parameter" translatable="false">
-    <item quantity="one">Parameter</item>
-    <item quantity="other">Parameters</item>
+  <string name="run_again">Réexécuter</string>
+  <string name="run_benchmark">Lancer le benchmark</string>
+  <string name="run_benchmark_confirmation_msg">Ce processus prend généralement plusieurs minutes et ne peut pas être interrompu une fois lancé. Voulez-vous continuer ?</string>
+  <string name="running_benchmark_msg">Benchmark du modèle en cours…</string>
+  <string name="save">Enregistrer</string>
+  <string name="secret">Secret</string>
+  <string name="select_downloaded_model">Sélectionnez un modèle téléchargé</string>
+  <string name="select_model">Sélectionnez un modèle</string>
+  <string name="selected_count">%d sélectionné(s)</string>
+  <string name="settings_dialog_gemma_prohibited_use_policy">Politique d’utilisation interdite de Gemma</string>
+  <string name="share">Partager</string>
+  <string name="slide_up_to_cancel">Glissez vers le haut pour annuler</string>
+  <string name="system_prompt_updated">Invite système mise à jour</string>
+  <string name="take_a_picture">Prendre une photo</string>
+  <string name="tap_to_change_color">Appuyez pour changer la couleur</string>
+  <string name="tap_to_see_value">Appuyez sur le graphique pour voir la valeur</string>
+  <string name="test">Tester</string>
+  <string name="text_image_generation_text_field_placeholder">Saisissez une invite…</string>
+  <string name="text_input_placeholder_llm_chat">Saisissez une invite…</string>
+  <string name="tos_dialog_title_app">Bienvenue dans Box</string>
+  <string name="tos_dialog_title_gemma">Conditions d’utilisation de Gemma</string>
+  <string name="tos_dialog_accept_and_continue_button_label">Accepter et continuer</string>
+  <string name="tos_dialog_agree_and_continue_button_label">Accepter et continuer</string>
+  <string name="try_it">Ouvrir</string>
+  <string name="turn_on_all">Tout activer</string>
+  <string name="turn_off_all">Tout désactiver</string>
+  <string name="undo">Annuler</string>
+  <string name="unsupported_action">Action non prise en charge</string>
+  <string name="set_screen_brightness_message">J’ai réglé la luminosité de l’écran à %1$d %%.</string>
+  <string name="set_timer_message">Minuteur réglé sur %1$d secondes.</string>
+  <string name="add_calendar_event_message">Ajout de « Réunion d’équipe (10 h – 11 h) » à votre agenda.</string>
+  <string name="take_picture_message">Ouverture de l’application Appareil photo.</string>
+  <string name="mobile_actions_title">Actions mobiles</string>
+  <string name="mobile_actions_description">Contrôlez votre appareil avec de simples commandes</string>
+  <string name="mobile_actions_supported_actions">Exemples d’actions prises en charge :</string>
+  <string name="mobile_actions_tab_model_response">Réponse du modèle</string>
+  <string name="mobile_actions_tab_function_called">Fonction(s) appelée(s)</string>
+  <string name="view_results">Voir les résultats</string>
+  <string name="view_console_logs">Voir les journaux de la console</string>
+  <string name="warming_up">préchauffage…</string>
+  <string name="warning_no_function_call">Aucune fonction reconnue</string>
+  <string name="snackbar_no_function_call">Aucune fonction reconnue</string>
+  <string name="unknown_error">Erreur inconnue</string>
+  <string name="view">Voir</string>
+  <string name="view_in_full_screen">Voir en plein écran</string>
+  <plurals name="parameter">
+    <item quantity="one">Paramètre</item>
+    <item quantity="many">Paramètres</item>
+    <item quantity="other">Paramètres</item>
   </plurals>
-  <string name="prompt_template_label_flash_on_off" translatable="false">Turn flashlight on/off</string>
-  <string name="prompt_template_label_flash_on" translatable="false">Flashlight on</string>
-  <string name="prompt_template_label_flash_off" translatable="false">Flashlight off</string>
-  <string name="prompt_template_label_create_contact" translatable="false">Create contact</string>
-  <string name="prompt_template_label_send_email" translatable="false">Send email</string>
-  <string name="prompt_template_label_create_calendar_event" translatable="false">Create calendar event</string>
-  <string name="prompt_template_label_show_location_on_map" translatable="false">Show location on map</string>
-  <string name="prompt_template_label_open_wifi_settings" translatable="false">Open WIFI settings</string>
-  <string name="prompt_template_label_set_alarm" translatable="false">Set alarm</string>
-  <string name="prompt_template_label_set_timer" translatable="false">Set timer</string>
-  <string name="prompt_template_label_dial_number" translatable="false">Dial number</string>
-  <string name="prompt_template_label_send_sms" translatable="false">Send SMS</string>
-  <string name="prompt_template_label_open_url" translatable="false">Open URL</string>
-  <string name="prompt_template_label_open_bluetooth_settings" translatable="false">Open Bluetooth settings</string>
-  <string name="prompt_template_label_open_sound_settings" translatable="false">Open sound settings</string>
+  <string name="prompt_template_label_flash_on_off">Allumer/éteindre la lampe de poche</string>
+  <string name="prompt_template_label_flash_on">Lampe de poche allumée</string>
+  <string name="prompt_template_label_flash_off">Lampe de poche éteinte</string>
+  <string name="prompt_template_label_create_contact">Créer un contact</string>
+  <string name="prompt_template_label_send_email">Envoyer un e-mail</string>
+  <string name="prompt_template_label_create_calendar_event">Créer un événement d’agenda</string>
+  <string name="prompt_template_label_show_location_on_map">Afficher un lieu sur la carte</string>
+  <string name="prompt_template_label_open_wifi_settings">Ouvrir les paramètres Wi-Fi</string>
+  <string name="prompt_template_label_set_alarm">Régler une alarme</string>
+  <string name="prompt_template_label_set_timer">Régler un minuteur</string>
+  <string name="prompt_template_label_dial_number">Composer un numéro</string>
+  <string name="prompt_template_label_send_sms">Envoyer un SMS</string>
+  <string name="prompt_template_label_open_url">Ouvrir une URL</string>
+  <string name="prompt_template_label_open_bluetooth_settings">Ouvrir les paramètres Bluetooth</string>
+  <string name="prompt_template_label_open_sound_settings">Ouvrir les paramètres audio</string>
+  <string name="mobile_actions_challenge_title">Défi de fine-tuning Actions mobiles</string>
+  <string name="mobile_actions_challenge_subtitle">Construisez-le pour y jouer !</string>
+  <string name="mobile_actions_challenge_description">Cette démo est verrouillée. Pour débloquer l’agent Actions mobiles, vous devez compiler le modèle vous-même à l’aide de notre recette open source.</string>
+  <string name="mobile_actions_challenge_instructions_title">Instructions :</string>
+  <string name="mobile_actions_challenge_instruction_1">1. <![CDATA[<b>Sur votre ordinateur</b>]]>, ouvrez <![CDATA[<a href="https://ai.google.dev/gemma/docs/mobile-actions">ce guide</a>]]></string>
+  <string name="mobile_actions_challenge_instruction_2">2. Suivez les instructions pour affiner (fine-tuner) le modèle et le convertir au format .litertlm.</string>
+  <string name="mobile_actions_challenge_instruction_3">3. Transférez le fichier sur ce téléphone.</string>
+  <string name="mobile_actions_challenge_instruction_4">4. Appuyez sur <![CDATA[<b>Charger le modèle</b>]]> ci-dessous pour débloquer la démo.</string>
+  <string name="mobile_actions_challenge_email_colab">M’envoyer le guide par e-mail</string>
+  <string name="mobile_actions_challenge_load_model">Charger le modèle</string>
+  <string name="aichat_emptystate_title">Chat IA</string>
+  <string name="aichat_emptystate_content">Discutez avec de grands modèles de langage fonctionnant sur l’appareil.</string>
+  <string name="add_script">Ajouter un script</string>
+  <string name="add_default_script">Ajouter le script par défaut</string>
+  <string name="add_skill">Ajouter une compétence</string>
+  <string name="add_skill_option_featured_list_title">Ajouter une compétence depuis la liste sélectionnée</string>
+  <string name="add_skill_option_featured_list_description">Ajoutez une compétence depuis une liste organisée de compétences proposées par la communauté</string>
+  <string name="add_skill_option_url_title">Charger une compétence depuis une URL</string>
+  <string name="add_skill_option_url_description">Saisissez l’URL d’un répertoire de compétence hébergé sur le Web</string>
+  <string name="add_skill_option_local_title">Importer une compétence locale</string>
+  <string name="add_skill_option_local_description">Importez le répertoire de la compétence depuis l’appareil</string>
+  <string name="add_skill_option_skill_creator_title">Créateur de compétence</string>
+  <string name="add_skill_option_skill_creator_description">Créez une compétence de zéro directement dans l’application</string>
+  <string name="add_skill_from_url_dialog_title">Ajouter une compétence depuis une URL</string>
+  <string name="add_skill_dialog_title_from_local_import">Importer une compétence locale</string>
+  <string name="add_skill_dialog_subtitle_from_local_import">Veuillez d’abord exécuter « adb push » pour copier tout le répertoire de la compétence dans /sdcard/Download</string>
+  <string name="add_skill_manual_input_sheet_title">Créer une compétence</string>
+  <string name="agent_skills">Compétences de l’agent</string>
+  <string name="agent_skills_description">Utilisez un raisonnement spécialisé de haut niveau en chargeant différentes compétences ou en créant les vôtres.\n\nEssayez d’appuyer sur un exemple d’invite ci-dessous pour voir les compétences de l’agent en action !</string>
+  <string name="disclaimer_dialog_content">Les compétences tierces ne sont ni créées ni approuvées par Google. Google n’est pas responsable de leur contenu, de leur sécurité ni de leurs pratiques de traitement des données.
 
-  <!-- Strings for MobileActionsChallengeDialog -->
-  <string name="mobile_actions_challenge_title" translatable="false">Mobile Actions Finetune Challenge</string>
-  <string name="mobile_actions_challenge_subtitle" translatable="false">Build it to play it!</string>
-  <string name="mobile_actions_challenge_description" translatable="false">This demo is locked. To unlock the Mobile Actions agent, you need to compile the model yourself using our open-source recipe.</string>
-  <string name="mobile_actions_challenge_instructions_title" translatable="false">Instructions:</string>
-  <string name="mobile_actions_challenge_instruction_1" translatable="false">1. <![CDATA[<b>On your computer</b>]]>, open <![CDATA[<a href="https://ai.google.dev/gemma/docs/mobile-actions">this guide</a>]]></string>
-  <string name="mobile_actions_challenge_instruction_2" translatable="false">2. Follow the instructions to fine tune the model and convert it to .litertlm format.</string>
-  <string name="mobile_actions_challenge_instruction_3" translatable="false">3. Transfer the file to this phone.</string>
-  <string name="mobile_actions_challenge_instruction_4" translatable="false">4. Tap <![CDATA[<b>Load Model</b>]]> below to unlock the demo.</string>
-  <string name="mobile_actions_challenge_email_colab" translatable="false">Email guide to myself</string>
-  <string name="mobile_actions_challenge_load_model" translatable="false">Load Model</string>
+Faites preuve de prudence avant de fournir des informations sensibles, telles que des pièces d’identité, des jetons ou des clés d’API.
 
-  <!-- Strings for skills -->
-  <string name="aichat_emptystate_title" translatable="false">AI Chat</string>
-  <string name="aichat_emptystate_content" translatable="false">Chat with on-device large language models.</string>
-  <string name="add_script" translatable="false">Add script</string>
-  <string name="add_default_script" translatable="false">Add default script</string>
-  <string name="add_skill" translatable="false">Add skill</string>
-  <string name="add_skill_option_featured_list_title" translatable="false">Add skill from featured list</string>
-  <string name="add_skill_option_featured_list_description" translatable="false">Add a skill from a curated list of community contributed skills</string>
-  <string name="add_skill_option_url_title" translatable="false">Load skill from URL</string>
-  <string name="add_skill_option_url_description" translatable="false">Enter the URL of a skill directory hosted on Web</string>
-  <string name="add_skill_option_local_title" translatable="false">Import local skill</string>
-  <string name="add_skill_option_local_description" translatable="false">Import the skill directory locally</string>
-  <string name="add_skill_option_skill_creator_title" translatable="false">Skill creator</string>
-  <string name="add_skill_option_skill_creator_description" translatable="false">Create a skill from scratch in-app</string>
-  <string name="add_skill_from_url_dialog_title" translatable="false">Add skill from URL</string>
-  <string name="add_skill_dialog_title_from_local_import" translatable="false">Import local skill</string>
-  <string name="add_skill_dialog_subtitle_from_local_import" translatable="false">Please first \"adb push\" the whole skill directory to /sdcard/Download</string>
-  <string name="add_skill_manual_input_sheet_title" translatable="false">Create a skill</string>
-  <string name="agent_skills" translatable="false">Agent Skills</string>
-  <string name="agent_skills_description" translatable="false">Use specialized, high-order reasoning by loading different skills or creating your own.\n\nTry tapping a sample prompt below to see Agent Skills in action!</string>
-  <string name="disclaimer_dialog_content" translatable="false">Third-party skills are not authored or endorsed by Google. Google is not responsible for their contents, security, or data handling practices.
-
-Please exercise caution before providing sensitive information, such as personal identification, tokens, or API keys.
-
-Any use of an Agent Skill is subject to the applicable terms for that Skill.</string>
-  <string name="disclaimer_dialog_title" translatable="false">Add third-party skill</string>
-  <string name="disclaimer_dialog_agree" translatable="false">Agree</string>
-  <string name="delete_script_dialog_title" translatable="false">Delete script</string>
-  <string name="delete_skill_dialog_title" translatable="false">Delete skill</string>
-  <string name="delete_skill_dialog_content" translatable="false">Are you sure you want to delete the skill?</string>
-  <string name="delete_selected_skills_title" translatable="false">Delete selected skills</string>
-  <plurals name="delete_selected_skills_content" translatable="false">
-    <item quantity="one">Are you sure you want to delete %d skill?</item>
-    <item quantity="other">Are you sure you want to delete %d skills?</item>
+Toute utilisation d’une compétence d’agent est soumise aux conditions applicables à cette compétence.</string>
+  <string name="disclaimer_dialog_title">Ajouter une compétence tierce</string>
+  <string name="disclaimer_dialog_agree">J’accepte</string>
+  <string name="delete_script_dialog_title">Supprimer le script</string>
+  <string name="delete_skill_dialog_title">Supprimer la compétence</string>
+  <string name="delete_skill_dialog_content">Voulez-vous vraiment supprimer la compétence ?</string>
+  <string name="delete_selected_skills_title">Supprimer les compétences sélectionnées</string>
+  <plurals name="delete_selected_skills_content">
+    <item quantity="one">Voulez-vous vraiment supprimer %d compétence ?</item>
+    <item quantity="many">Voulez-vous vraiment supprimer %d compétences ?</item>
+    <item quantity="other">Voulez-vous vraiment supprimer %d compétences ?</item>
   </plurals>
-  <plurals name="selected_custom_skills_count" translatable="false">
-    <item quantity="one">%d selected</item>
-    <item quantity="other">%d selected</item>
+  <plurals name="selected_custom_skills_count">
+    <item quantity="one">%d sélectionnée</item>
+    <item quantity="many">%d sélectionnées</item>
+    <item quantity="other">%d sélectionnées</item>
   </plurals>
-  <string name="built_in_skills_title" translatable="false">Built-in Skills</string>
-  <string name="custom_skills_title" translatable="false">Custom Skills</string>
-  <string name="describe_requirements" translatable="false">Describe requirements</string>
-  <string name="describe_input_data" translatable="false">Describe input data</string>
-  <string name="describe_input_data_support_text" translatable="false">The field names need to match the ones in instructions.</string>
-  <string name="describe_output_data" translatable="false">Describe output data</string>
-  <string name="duplicated_script_name" translatable="false">Duplicated script name</string>
-  <string name="enable_skill_dialog_content" translatable="false">Please enable the skill by tapping the Skills button below.</string>
-  <string name="edit_skill" translatable="false">Edit skill</string>
-  <string name="enter_skill_url" translatable="false">Enter URL of skill\'s root directory</string>
-  <string name="featured_skills_title" translatable="false">Featured skills</string>
-  <string name="featured_skills_description" translatable="false">A curated list of community contributed skills</string>
-  <string name="generate_llm_prompt_title" translatable="false">Generate LLM prompt</string>
-  <string name="generate_llm_prompt_button_label" translatable="false">LLM prompt</string>
-  <string name="learn_how_to_write_skills" translatable="false">Learn how to write skills</string>
-  <string name="loading_skills_allowlist" translatable="false">Loading featured skills...</string>
-  <string name="manage_skills" translatable="false">Manage skills</string>
-  <string name="manage_skills_description" translatable="false">View, create, and manage your skills</string>
-  <string name="skill_limit_warning" translatable="false">Enabling more than %s may impact performance.</string>
-  <string name="no_directory_selected" translatable="false">No directory selected</string>
-  <string name="pick_skill_dir" translatable="false">Pick skill\'s root directory</string>
-  <string name="prompt_copied_message" translatable="false">Prompt copied to clipboard. Paste it into your favorite LLM app to generate the code and copy/paste the code here.</string>
-  <string name="prompt_chip_kitchen_adventure" translatable="false">Kitchen adventure</string>
-  <string name="prompt_chip_calculate_hash" translatable="false">Calculate hash</string>
-  <string name="prompt_chip_query_wikipedia" translatable="false">Query Wikipedia</string>
-  <string name="prompt_chip_plot_chart" translatable="false">Plot chart</string>
-  <string name="prompt_chip_interactive_map" translatable="false">Interactive map</string>
-  <string name="prompt_chip_text_spinner" translatable="false">Spin label on my head</string>
-  <string name="prompt_chip_send_email" translatable="false">Send email</string>
-  <string name="replace_skill_dialog_title" translatable="false">Replace existing skill</string>
-  <string name="replace_skill_dialog_content" translatable="false">A skill with the same name already exists. Do you want to replace it?</string>
-  <string name="search_skill" translatable="false">Search for a skill</string>
-  <string name="select_script" translatable="false">Select script</string>
-  <string name="script_name" translatable="false">Script name</string>
-  <string name="script_content" translatable="false">Script content</string>
-  <string name="skills" translatable="false">Skills</string>
-  <plurals name="skills_count" translatable="false">
-    <item quantity="one">%d skill</item>
-    <item quantity="other">%d skills</item>
+  <string name="built_in_skills_title">Compétences intégrées</string>
+  <string name="custom_skills_title">Compétences personnalisées</string>
+  <string name="describe_requirements">Décrire les besoins</string>
+  <string name="describe_input_data">Décrire les données d’entrée</string>
+  <string name="describe_input_data_support_text">Les noms de champs doivent correspondre à ceux des instructions.</string>
+  <string name="describe_output_data">Décrire les données de sortie</string>
+  <string name="duplicated_script_name">Nom de script en double</string>
+  <string name="enable_skill_dialog_content">Veuillez activer la compétence en appuyant sur le bouton Compétences ci-dessous.</string>
+  <string name="edit_skill">Modifier la compétence</string>
+  <string name="enter_skill_url">Saisissez l’URL du répertoire racine de la compétence</string>
+  <string name="featured_skills_title">Compétences sélectionnées</string>
+  <string name="featured_skills_description">Une liste organisée de compétences proposées par la communauté</string>
+  <string name="generate_llm_prompt_title">Générer l’invite LLM</string>
+  <string name="generate_llm_prompt_button_label">Invite LLM</string>
+  <string name="learn_how_to_write_skills">Apprendre à écrire des compétences</string>
+  <string name="loading_skills_allowlist">Chargement des compétences sélectionnées…</string>
+  <string name="manage_skills">Gérer les compétences</string>
+  <string name="manage_skills_description">Consultez, créez et gérez vos compétences</string>
+  <string name="skill_limit_warning">Activer plus de %s compétences peut nuire aux performances.</string>
+  <string name="no_directory_selected">Aucun répertoire sélectionné</string>
+  <string name="pick_skill_dir">Choisir le répertoire racine de la compétence</string>
+  <string name="prompt_copied_message">Invite copiée dans le presse-papiers. Collez-la dans votre application LLM préférée pour générer le code, puis copiez-collez ce code ici.</string>
+  <string name="prompt_chip_kitchen_adventure">Aventure culinaire</string>
+  <string name="prompt_chip_calculate_hash">Calculer un hachage</string>
+  <string name="prompt_chip_query_wikipedia">Interroger Wikipédia</string>
+  <string name="prompt_chip_plot_chart">Tracer un graphique</string>
+  <string name="prompt_chip_interactive_map">Carte interactive</string>
+  <string name="prompt_chip_text_spinner">Faire tourner une étiquette sur ma tête</string>
+  <string name="prompt_chip_send_email">Envoyer un e-mail</string>
+  <string name="replace_skill_dialog_title">Remplacer la compétence existante</string>
+  <string name="replace_skill_dialog_content">Une compétence du même nom existe déjà. Voulez-vous la remplacer ?</string>
+  <string name="search_skill">Rechercher une compétence</string>
+  <string name="select_script">Sélectionner un script</string>
+  <string name="script_name">Nom du script</string>
+  <string name="script_content">Contenu du script</string>
+  <string name="skills">Compétences</string>
+  <plurals name="skills_count">
+    <item quantity="one">%d compétence</item>
+    <item quantity="many">%d compétences</item>
+    <item quantity="other">%d compétences</item>
   </plurals>
-  <string name="skill_name_input_description" translatable="false">REQUIRED. In the form of my-skill-name</string>
-  <string name="skill_description_input_description" translatable="false">REQUIRED. A brief description of the skill\'s function and trigger conditions or keywords.</string>
-  <string name="skill_instructions_input_description" translatable="false">Detailed instructions in Markdown format that LLM must follow to accomplish the task.</string>
-  <string name="use_call_js_template" translatable="false">Use Call JS template</string>
-
-  <!-- The following entries are for accessibility -->
-
-  <!-- Content description spoken when the "add" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_add_icon">Add</string>
-  <!-- Content description spoken when the "import model" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_import_model_button">Import model</string>
-  <!-- Content description spoken when the task card is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_task_card">%1$s task with %2$d models</string>
-  <!-- Content description spoken when the error icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_error">Error</string>
-  <!-- Content description spoken when the "import model from local file" button is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_import_model_from_local_file_button">Import model from local file</string>
-  <!-- Content description spoken when the back arrow icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_navigate_back_icon">Go back</string>
-  <!-- Content description spoken when the settings icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_app_settings_icon">Settings</string>
-  <!-- Content description spoken when the done icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_done_icon">Done</string>
-  <!-- Content description spoken when the collapse icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_collapse_icon">Collapse</string>
-  <!-- Content description spoken when the expand icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_expand_icon">Expand</string>
-  <!-- Content description spoken when the stop icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_stop_icon">Stop</string>
-  <!-- Content description spoken when the delete icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_delete_icon">Delete</string>
-  <!-- Content description spoken when the close icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_close_icon">Close</string>
-  <!-- Content description spoken when the selected icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_selected_icon">Selected</string>
-  <!-- Content description spoken when the "model settings" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_model_settings_icon">Model settings</string>
-  <!-- Content description spoken when the "reset session" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_reset_session_icon">Reset session</string>
-  <!-- Content description spoken when the "model picker chip" is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_change_model">Current model is %1$s. Tap to change model.</string>
-  <!-- Content description spoken when the "close image viewer" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_close_image_viewer_icon">Close image viewer</string>
-  <!-- Content description spoken when the "copy to clipboard" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_copy_to_clipboard_icon">Copy to clipboard</string>
-  <!-- Content description spoken when the "prompt input" text field is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_prompt_input_text_field">Prompt input</string>
-  <!-- Content description spoken when the "send prompt" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_send_prompt_icon">Send prompt</string>
-  <!-- Content description spoken when the "model response" text is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_model_response_text">Model response text</string>
-  <!-- Content description spoken when the "clear input history" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_clear_input_history_icon">Clear input history</string>
-  <!-- Content description spoken when the "delete input history entry" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_delete_input_history_entry_icon">Delete input history entry</string>
-  <!-- Content description spoken when the "content input field" is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_content_input_field">Content input</string>
-  <!-- Content description spoken when the "add example prompt" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_add_example_prompt_icon">Add example prompt</string>
-  <!-- Content description spoken when the image thumbnail is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_image_thumbnail">Image thumbnail</string>
-  <!-- Content description spoken when an user image is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_user_image">User image %1$d</string>
-  <!-- Content description spoken when an user image in a group is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_user_image_in_group">User image %1$d of %2$d</string>
-  <!-- Content description spoken when the "add content" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_add_content_icon">Add content</string>
-  <!-- Content description spoken when the "camera shutter" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_camera_shutter_icon">Camera shutter</string>
-  <!-- Content description spoken when the "toggle front or back camera" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_toggle_front_back_camera_icon">Toggle front or back camera</string>
-  <!-- Content description spoken when the "pick file" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_pick_file">Pick file</string>
-  <!-- Content description spoken when the "play audio" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_play_audio_icon">Play audio</string>
-  <!-- Content description spoken when the "stop playback" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_stop_playback_icon">Stop playback</string>
-  <!-- Content description spoken when the "send audio clip" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_send_audio_clip_icon">Send audio clip</string>
-  <!-- Content description spoken when the "start recording" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_start_recording">Start recording</string>
-  <!-- Content description spoken when the "downloaded" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_downloaded_icon">Downloaded</string>
-  <!-- Content description spoken when the "not downloaded" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_not_downloaded_icon">Not downloaded</string>
-  <!-- Content description spoken when the "downloading" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_downloading_icon">Downloading</string>
-  <!-- Content description spoken when the "download failed" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_download_failed_icon">Download failed</string>
-  <!-- Content description spoken when the "download failed" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_chat_panel">Chat panel</string>
-  <!-- Content description spoken when the "switch to keyboard" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_switch_to_keyboard">Switch to keyboard</string>
-  <!-- Content description spoken when the "switch to voice" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_switch_to_voice">Switch to voice</string>
-  <!-- Content description spoken when the "show history" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_show_history">Show history</string>
-  <!-- Content description spoken when the "more options" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_more_options">More options</string>
-  <!-- Content description spoken when the "help" icon is focused. [CHAR_LIMIT=NONE] -->
-  <string name="cd_help">Help</string>
-  <!-- Content description spoken when the "menu" icon is focused. [CHAR_LIMIT=NONE] -->
+  <string name="skill_name_input_description">OBLIGATOIRE. Sous la forme ma-competence</string>
+  <string name="skill_description_input_description">OBLIGATOIRE. Brève description de la fonction de la compétence et des conditions ou mots-clés qui la déclenchent.</string>
+  <string name="skill_instructions_input_description">Instructions détaillées au format Markdown que le LLM doit suivre pour accomplir la tâche.</string>
+  <string name="use_call_js_template">Utiliser le modèle Call JS</string>
+  <string name="cd_add_icon">Ajouter</string>
+  <string name="cd_import_model_button">Importer un modèle</string>
+  <string name="cd_task_card">Tâche %1$s avec %2$d modèles</string>
+  <string name="cd_error">Erreur</string>
+  <string name="cd_import_model_from_local_file_button">Importer un modèle depuis un fichier local</string>
+  <string name="cd_navigate_back_icon">Retour</string>
+  <string name="cd_app_settings_icon">Paramètres</string>
+  <string name="cd_done_icon">Terminé</string>
+  <string name="cd_collapse_icon">Réduire</string>
+  <string name="cd_expand_icon">Développer</string>
+  <string name="cd_stop_icon">Arrêter</string>
+  <string name="cd_delete_icon">Supprimer</string>
+  <string name="cd_close_icon">Fermer</string>
+  <string name="cd_selected_icon">Sélectionné</string>
+  <string name="cd_model_settings_icon">Paramètres du modèle</string>
+  <string name="cd_reset_session_icon">Réinitialiser la session</string>
+  <string name="cd_change_model">Le modèle actuel est %1$s. Appuyez pour changer de modèle.</string>
+  <string name="cd_close_image_viewer_icon">Fermer la visionneuse d’images</string>
+  <string name="cd_copy_to_clipboard_icon">Copier dans le presse-papiers</string>
+  <string name="cd_prompt_input_text_field">Saisie de l’invite</string>
+  <string name="cd_send_prompt_icon">Envoyer l’invite</string>
+  <string name="cd_model_response_text">Texte de la réponse du modèle</string>
+  <string name="cd_clear_input_history_icon">Effacer l’historique de saisie</string>
+  <string name="cd_delete_input_history_entry_icon">Supprimer l’entrée de l’historique de saisie</string>
+  <string name="cd_content_input_field">Saisie du contenu</string>
+  <string name="cd_add_example_prompt_icon">Ajouter un exemple d’invite</string>
+  <string name="cd_image_thumbnail">Miniature de l’image</string>
+  <string name="cd_user_image">Image de l’utilisateur %1$d</string>
+  <string name="cd_user_image_in_group">Image de l’utilisateur %1$d sur %2$d</string>
+  <string name="cd_add_content_icon">Ajouter du contenu</string>
+  <string name="cd_camera_shutter_icon">Déclencheur de l’appareil photo</string>
+  <string name="cd_toggle_front_back_camera_icon">Basculer entre la caméra avant et arrière</string>
+  <string name="cd_pick_file">Choisir un fichier</string>
+  <string name="cd_play_audio_icon">Lire l’audio</string>
+  <string name="cd_stop_playback_icon">Arrêter la lecture</string>
+  <string name="cd_send_audio_clip_icon">Envoyer le clip audio</string>
+  <string name="cd_start_recording">Démarrer l’enregistrement</string>
+  <string name="cd_downloaded_icon">Téléchargé</string>
+  <string name="cd_not_downloaded_icon">Non téléchargé</string>
+  <string name="cd_downloading_icon">Téléchargement en cours</string>
+  <string name="cd_download_failed_icon">Échec du téléchargement</string>
+  <string name="cd_chat_panel">Panneau de discussion</string>
+  <string name="cd_switch_to_keyboard">Passer au clavier</string>
+  <string name="cd_switch_to_voice">Passer à la voix</string>
+  <string name="cd_show_history">Afficher l’historique</string>
+  <string name="cd_more_options">Plus d’options</string>
+  <string name="cd_help">Aide</string>
   <string name="cd_menu">Menu</string>
-
 </resources>
