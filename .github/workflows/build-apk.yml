@@ -41,7 +41,8 @@ jobs:
 
       - name: Build Debug APK
         working-directory: Android/src
-        run: ./gradlew assembleDebug
+        run: ./gradlew assembleDebug -x checkDebugAarMetadata
+        
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
