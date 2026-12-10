@@ -16,6 +16,22 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
+      - name: Auto-fix remaining kotlinOptions
+        working-directory: Android/src
+        run: |
+          python3 -c '
+          import glob, re
+          for path in glob.glob("**/build.gradle.kts", recursive=True):
+              with open(path, "r") as f:
+                  content = f.read()
+              new_content = re.sub(r"kotlinOptions\s*\{\s*jvmTarget\s*=\s*\"(\d+)\"\s*\}", "", content)
+              if new_content != content:
+                  new_content += "\nkotlin {\n    compilerOptions {\n        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)\n    }\n}\n"
+                  with open(path, "w") as f:
+                      f.write(new_content)
+                  print("Fixed:", path)
+          '
+
       - name: Grant execute permission for gradlew
         working-directory: Android/src
         run: chmod +x gradlew
