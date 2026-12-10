@@ -16,6 +16,7 @@
 
 <resources>
   <!-- Traduction française de Box. -->
+  <string name="app_name">Box</string>
   <string name="all">Tout</string>
   <string name="add">Ajouter</string>
   <string name="added">Ajouté</string>
