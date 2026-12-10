@@ -16,7 +16,7 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Auto-fix remaining kotlinOptions
+      - name: Auto-fix kotlinOptions and compileSdk
         working-directory: Android/src
         run: |
           python3 -c '
@@ -27,6 +27,16 @@ jobs:
               new_content = re.sub(r"kotlinOptions\s*\{\s*jvmTarget\s*=\s*\"(\d+)\"\s*\}", "", content)
               if new_content != content:
                   new_content += "\nkotlin {\n    compilerOptions {\n        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)\n    }\n}\n"
+              new_content = re.sub(r"compileSdk\s*=\s*\d+", "compileSdk = 36", new_content)
+              if new_content != content:
+                  with open(path, "w") as f:
+                      f.write(new_content)
+                  print("Fixed:", path)
+          for path in glob.glob("**/libs.versions.toml", recursive=True):
+              with open(path, "r") as f:
+                  content = f.read()
+              new_content = re.sub(r"compileSdk\s*=\s*\"\d+\"", "compileSdk = \"36\"", content)
+              if new_content != content:
                   with open(path, "w") as f:
                       f.write(new_content)
                   print("Fixed:", path)
@@ -45,4 +55,3 @@ jobs:
         with:
           name: Box-FR-APK
           path: Android/src/app/build/outputs/apk/debug/*.apk
-          
