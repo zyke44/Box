@@ -1,0 +1,27 @@
+<!--
+ Copyright 2025 Google LLC
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+ http://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+
+<resources>
+ <!-- Traduction française de Box. -->
+ <string name="all">Tout</string>
+ <string name="add">Ajouter</string>
+ <string name="added">Ajouté</string>
+ <string name="add_audio">+Audio</string>
+ <string name="aicore_access_panel_title">Vous ne pouvez pas encore accéder à ce modèle. Suivez les étapes puis revenez une fois terminé.</string>
+ <string name="aicore_access_panel_button">Ouvrir le guide</string>
+ <string name="aicore_image_limit_message">Le modèle actuel ne prend en charge qu’une seule image par conversation. Pour interroger une autre image, créez une nouvelle conversation.</string>
+ <string name="aichat_initializing_title">Initialisation du modèle</string>
+ <string name="aichat_initializing_content">Patientez, cela peut prendre jusqu’à 1 minute
