@@ -38,7 +38,10 @@ jobs:
                       f.write(new_content)
                   print("Fixed:", path)
           '
-
+      - name: Restore original English strings.xml
+        working-directory: Android/src
+        run: curl -sL https://raw.githubusercontent.com/jegly/Box/main/Android/src/app/src/main/res/values/strings.xml -o app/src/main/res/values/strings.xml
+        
       - name: Grant execute permission for gradlew
         working-directory: Android/src
         run: chmod +x gradlew
