@@ -51,7 +51,8 @@ jobs:
 
       - name: Build Debug APK
         working-directory: Android/src
-        run: mkdir -p smollm/build/intermediates/aar_metadata_check/debug/checkDebugAarMetadata && ./gradlew assembleDebug -x checkDebugAarMetadata
+        run: find . -maxdepth 3 -name "build.gradle.kts" -execdir mkdir -p build/intermediates/aar_metadata_check/debug/checkDebugAarMetadata \; && ./gradlew assembleDebug -x checkDebugAarMetadata
+
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
